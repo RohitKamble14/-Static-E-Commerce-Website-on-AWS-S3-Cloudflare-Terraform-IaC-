@@ -1,0 +1,12 @@
+# Terraform local files
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+
+# Sensitive vars
+terraform.tfvars
+
+# OS/editor junk
+.DS_Store
+*.log
